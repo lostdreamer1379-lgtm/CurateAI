@@ -9,6 +9,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: 'auto',
       manifest: false, // we ship a hand-authored public/manifest.webmanifest instead
       includeAssets: [
         'favicon.svg',
